@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+    text-align: center;
+}
+
+h3{
+    color: white;
+    font-size: 1.5rem;
+    margin: 5px auto;
+}
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+
+#num1{
+    font-family: "calculator";
+    background-color: black;
+    height: 100px;
+    margin: 10px auto;
+    border-radius: 5px;
+    color: #F94F6D;
+    font-size: 5rem;
+}
+#num2{
+    background-color: black;
+    height: 100px;
+    margin: 10px auto;
+    border-radius: 5px;
+    color: #F94F6D;
+    font-size: 5rem;
+    font-family: "calculator";
+}
+
+button{
+    font-family: "calculator";
+    background-color: #1B244A;
+    color: white;
+    border: 2px solid #9AABD8;
+    border-radius: 4px;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+@font-face{
+    font-family: "calculator";
+    src: url("Technology.ttf");
+}
